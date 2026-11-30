@@ -1,3 +1,3 @@
 cd ../
-npm init
-npm install prettier prettier-plugin-go-template --save-dev
+pnpm init
+pnpm add -D prettier prettier-plugin-go-template
