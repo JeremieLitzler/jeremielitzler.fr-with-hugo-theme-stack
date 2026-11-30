@@ -110,8 +110,8 @@ To catch this on every build, `scripts/validate-xml-output.mjs` is a zero-depend
 - well-formedness (balanced tags), and
 - sitemap `<loc>` URLs being absolute under the site base URL.
 
-It runs after the Hugo build via `npm run build:ci` (the Netlify build command), so a malformed file fails the deploy. Run it locally with:
+It runs after the Hugo build via `pnpm run build:ci` (the Netlify build command), so a malformed file fails the deploy. Run it locally with:
 
 ```sh
-npm run build:ci
+pnpm run build:ci
 ```

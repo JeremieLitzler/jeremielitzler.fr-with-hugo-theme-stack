@@ -14,7 +14,7 @@ command = """\
   rm "dart-sass-${DART_SASS_VERSION}-linux-x64.tar.gz" && \
   export PATH="${HOME}/.local/dart-sass:${PATH}" && \
   hugo env && \
-  npm run build:ci
+  pnpm run build:ci
   """
 
 [build.environment]

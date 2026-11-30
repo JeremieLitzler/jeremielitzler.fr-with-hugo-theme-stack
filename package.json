@@ -8,7 +8,7 @@
     "netlify": "netlify",
     "build": "hugo --gc --minify",
     "test:xml": "node scripts/validate-xml-output.mjs",
-    "build:ci": "npm run build && npm run test:xml"
+    "build:ci": "pnpm run build && pnpm run test:xml"
   },
   "keywords": [],
   "author": "",
@@ -19,5 +19,6 @@
   "devDependencies": {
     "@types/node": "^20.11.21",
     "netlify-cli": "^17.19.6"
-  }
+  },
+  "packageManager": "pnpm@12.25.1"
 }
