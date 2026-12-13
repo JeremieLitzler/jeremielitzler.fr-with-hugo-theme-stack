@@ -3,11 +3,11 @@
     <div class="section-card">
       <div class="section-details">
         <h1 class="section-title">
-          {{ with .Params.title }}
+          {{ with .Title }}
             {{ . }}
           {{ end }}
         </h1>
-        {{ with .Params.description }}
+        {{ with .Description }}
           <h2 class="section-description">{{ . }}</h2>
         {{ end }}
       </div>

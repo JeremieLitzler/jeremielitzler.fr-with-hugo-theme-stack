@@ -20,14 +20,14 @@
         <h2 class="article-title">
             <a href="{{ $Page.RelPermalink }}"> {{- $Page.Title -}} </a>
         </h2>
-        {{ with $Page.Params.description }}
+        {{ with $Page.Description }}
         <h3 class="article-subtitle">{{ . }}</h3>
         {{ end }}
         {{ else }}
         <h1 class="article-title">
             <a href="{{ $Page.RelPermalink }}">{{- $Page.Title -}}</a>
         </h1>
-        {{ with $Page.Params.description }}
+        {{ with $Page.Description }}
         <h2 class="article-subtitle">{{ . }}</h2>
         {{ end }}
         {{ end }}

@@ -11,7 +11,7 @@
     <div class="section-card">
       <div class="section-details">
         <h1 class="section-term">{{ .Title }}</h1>
-        {{ with .Params.description }}
+        {{ with .Description }}
           <p class="section-description">{{ . }}</p>
         {{ end }}
         <p class="section-count">Contient {{ T "list.page" (len .Pages) }}</p>
